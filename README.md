@@ -16,4 +16,4 @@ All demo data is fictional, and every number above comes from a real run documen
 TypeScript · Python · Model Context Protocol · Claude API / tool use · FastAPI · n8n · Google Apps Script · Excel / Power Query
 
 ## Work with me
-Fixed-scope projects: an MCP server for your tool, an AI agent for your workflow, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58)
+Fixed-scope projects: an MCP server for your tool, an AI agent for your workflow, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58) · [Fixed-price MCP server on Fiverr](https://www.fiverr.com/bergamascocaio/build-a-custom-mcp-server-to-connect-claude-to-your-tools-and-data)
