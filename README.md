@@ -1,0 +1,19 @@
+# Caio B. · AI Automation Engineer
+
+I connect LLMs (Claude, GPT) to the systems a business already runs: CRMs, spreadsheets, helpdesks, databases, internal APIs. Everything ships with guardrails, automated tests, and an eval that shows how often it's right.
+
+## Showcase projects
+
+| Project | What it does | Proof |
+|---|---|---|
+| [sheets-crm-mcp](https://github.com/DimbaPride/sheets-crm-mcp) | MCP server that lets Claude search and add contacts in a Google Sheet CRM. No delete tool, single-row writes, audit log, bearer-auth HTTP. | 64 tests · real Claude Code session in the README |
+| [support-triage-agent](https://github.com/DimbaPride/support-triage-agent) | Triage agent: category, priority, churn risk, a KB-grounded draft reply, Slack escalation. PII redaction, never auto-sends. | 68 tests · eval on 40 labeled tickets: 97.5% category, 100% escalation recall |
+| [invoice-extraction](https://github.com/DimbaPride/invoice-extraction) | Invoices, receipts and scans to validated JSON, CSV, XLSX or Sheets. Math checks, self-correction, human-review queue, dedup. | 87 tests · eval on 23 documents: 100% total match, all trap documents caught |
+
+All demo data is fictional, and every number above comes from a real run documented in its repo.
+
+## Stack
+TypeScript · Python · Model Context Protocol · Claude API / tool use · FastAPI · n8n · Google Apps Script · Excel / Power Query
+
+## Work with me
+Fixed-scope projects: an MCP server for your tool, an AI agent for your workflow, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58)
