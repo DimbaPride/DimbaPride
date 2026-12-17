@@ -6,9 +6,10 @@ I connect LLMs (Claude, GPT) to the systems a business already runs: CRMs, sprea
 
 | Project | What it does | Proof |
 |---|---|---|
-| [sheets-crm-mcp](https://github.com/DimbaPride/sheets-crm-mcp) | MCP server that lets Claude search and add contacts in a Google Sheet CRM. No delete tool, single-row writes, audit log, bearer-auth HTTP. | 64 tests · real Claude Code session in the README |
+| [sheets-crm-mcp](https://github.com/DimbaPride/sheets-crm-mcp) | MCP server that lets Claude search and add contacts in a Google Sheet CRM. No delete tool, single-row writes, audit log, OAuth or bearer auth. | 105 tests · OAuth 2.1 for claude.ai custom connectors · deploy kit (Render/Fly) |
 | [support-triage-agent](https://github.com/DimbaPride/support-triage-agent) | Triage agent: category, priority, churn risk, a KB-grounded draft reply, Slack escalation. PII redaction, never auto-sends. | 68 tests · eval on 40 labeled tickets: 97.5% category, 100% escalation recall |
 | [invoice-extraction](https://github.com/DimbaPride/invoice-extraction) | Invoices, receipts and scans to validated JSON, CSV, XLSX or Sheets. Math checks, self-correction, human-review queue, dedup. | 87 tests · eval on 23 documents: 100% total match, all trap documents caught |
+| [n8n-claude-lead-workflow](https://github.com/DimbaPride/n8n-claude-lead-workflow) | n8n workflow with a Claude step: validate, dedupe, strict-JSON classification, Google Sheets, Slack. Explicit branches for empty or invalid LLM output, retries, fallback. | 32 tests · 48 cases through a live n8n run: 100% routing, every injected LLM failure handled |
 
 All demo data is fictional, and every number above comes from a real run documented in its repo.
 
@@ -16,4 +17,4 @@ All demo data is fictional, and every number above comes from a real run documen
 TypeScript · Python · Model Context Protocol · Claude API / tool use · FastAPI · n8n · Google Apps Script · Excel / Power Query
 
 ## Work with me
-Fixed-scope projects: an MCP server for your tool, an AI agent for your workflow, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58) · [Fixed-price MCP server on Fiverr](https://www.fiverr.com/bergamascocaio/build-a-custom-mcp-server-to-connect-claude-to-your-tools-and-data)
+Fixed-scope projects: an MCP server for your tool, an AI agent or n8n workflow for your process, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58) · [Fixed-price MCP server on Fiverr](https://www.fiverr.com/bergamascocaio/build-a-custom-mcp-server-to-connect-claude-to-your-tools-and-data)
