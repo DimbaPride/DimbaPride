@@ -18,3 +18,8 @@ TypeScript · Python · Model Context Protocol · Claude API / tool use · FastA
 
 ## Work with me
 Fixed-scope projects: an MCP server for your tool, an AI agent or n8n workflow for your process, or document extraction for your back office. → [Hire me on Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58) · [Fixed-price MCP server on Fiverr](https://www.fiverr.com/bergamascocaio/build-a-custom-mcp-server-to-connect-claude-to-your-tools-and-data)
+
+Fixed-price packages on Upwork:
+- [Custom MCP server that connects Claude to your tools and data](https://www.upwork.com/services/product/development-it-a-custom-mcp-server-that-connects-claude-to-your-tools-and-data-2133752000190849962) (from US$99)
+- [n8n workflow with Claude/ChatGPT, strict JSON and retries](https://www.upwork.com/services/product/development-it-an-n8n-claude-chatgpt-workflow-with-strict-json-and-retries-2133900145432137492) (from US$99)
+- [Pricing and margin spreadsheet with live formulas and AI answers](https://www.upwork.com/services/product/development-it-a-pricing-and-margin-spreadsheet-with-live-formulas-and-ai-answers-2133902747753729003) (from US$79)
